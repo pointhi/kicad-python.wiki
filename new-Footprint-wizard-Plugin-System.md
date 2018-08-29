@@ -6,6 +6,7 @@ It should be able to:
 * load as a plugin into KiCad and be accessed via the "footprint wizard" menu
 * executed as a script from the command line
   * support for cmake
+* generate footprints/symbols for the use in other scripts
 * generate footprints and 3d-models (and schematic symbols in the future)
 
 It has to support:
