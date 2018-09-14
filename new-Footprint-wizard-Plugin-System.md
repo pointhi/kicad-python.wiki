@@ -62,7 +62,52 @@ DIP:
 
 ### library specification
 ```yaml
-KLC3:
- courtyard: !override 0.25mm  # without !override, value simply serves as default
 # TODO: allow all things depending on some constraints (match name, size,...)
+layers:
+- silkreen:
+  - layer: 'F.SilkS'
+    line_width: 0.15
+    line_length_min: 0.4
+    text_size: [1, 1]
+    text_thickness: 0.12
+    pad_clearance: 0.2
+    fabrication_offset: 0.11
+
+- outline:
+  - layer: 'F.Fab'
+    line_width: 0.1
+    text_size: [1, 1]
+    text_thickness: 0.12
+    pin1_marker_length: 1
+
+- courtyard:
+  - layer: 'F.CrtYd'
+    offset: 0.25  # TODO: dependent on type
+    grid: 0.01
+    line_width: 0.05
+
+- drawing:
+  - layer: 'Dwgs.User'
+    line_width: 0.12
+
+- board_edge:
+  - layer: 'Edge.Cuts'
+    line_width: 0.12
+
+references:
+- layer: 'F.SilkS'
+  position: 'top'  # top | inside | bottom
+  text_size: [1,1]
+  text_thickness: 0.15
+- layer: 'F.Fab'
+  position: 'inside'  # top | inside | bottom
+  size:
+  - min: [0.25, 0.25]
+    max: [1, 1]
+
+values:
+- layer: 'F.Fab'
+  position: 'bottom'  # top | inside | bottom
+  text_size: [1, 1]
+  fontwidth: 0.15
 ```
