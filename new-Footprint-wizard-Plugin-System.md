@@ -55,12 +55,13 @@ DIP:
    pad_size: [1.8+-0.1mm, 1.8+-0.1mm]
    spacing: 2.54mm
  variants:
- - pins: 4
+ - pins: !iterate [4, 8, 12, 16]  # every iterate variable is used in all possible ways to generate all footprints
    pad_size: [2+-0.1mm, 1.8+-0.1mm]
    
 ```
 
 ### library specification
+
 ```yaml
 # TODO: allow all things depending on some constraints (match name, size,...)
 layers:
