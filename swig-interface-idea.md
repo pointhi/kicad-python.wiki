@@ -14,7 +14,9 @@ kicad          # main package
 
 ## Common
 
-```
+```python
+(abstract) EdaItem
+
 ```
 
 ## Eeschema
@@ -25,11 +27,26 @@ kicad          # main package
 ## Pcbnew
 
 ```python
-Board
-|- __init__()                # create new board
-|- (static) from_editor()    # get board from editor
-|- (static) from_file(file)  # load board from file
-|- (static) to_file(file)    # store board to file
+
+(abstract) BoardItem extends EdaItem # base class of board items, required?
+
+Board extends BoardItem          # representation of a pcb-board
+|- __init__()                    # create new board
+|- (static) from_editor()        # get board from editor
+|- (static) from_file(file)      # load board from file
+|- (static) to_file(file)        # store board to file
+
+items.Dimensions extends BoardItem     # representation of a dimension item
+
+(abstract) items.Drawsegment extends BoardItem
+
+items.Arc extends Drawsegment
+
+items.Circle extends Drawsegment
+
+items.Line extends Drawsegment
+
+items.Polygon extends Drawsegment
 
 ```
 
