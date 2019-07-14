@@ -59,6 +59,10 @@ item.Track
 io.Import
 io.Export
 io.Plot    # merge with export?
+
+erc.??     # create new erc rule, run erc?
+
+utils.??   # helpers for schematic/symbol generation
 ```
 
 ## Pcbnew
@@ -84,12 +88,17 @@ io.Import
 io.Export
 io.Plot    # merge with export?
 
+drc.??     # create new drc rule, run drc?
+
 utils.??   # helpers for footprint/board generation (like in KicadModTree)
 ```
 
 ## Util
 
 ```
-scripting.Argparse  # import data from .yml files, footprint wizard,...
-scripting.Parameter # defines a specified datavalue (measurement,... imported from file or wizard)
+scripting.Bom     # create a BOM
+scripting.Wizard  # create footprints/symbols/3d-models
+scripting.Tool    # create Action Plugin (to some extend also scriptable)
+scripting.util.Argparse  # import data from .yml files, footprint wizard,...
+scripting.util.Parameter # defines a specified datavalue (measurement,... imported from file or wizard)
 ```
