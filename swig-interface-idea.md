@@ -25,11 +25,14 @@ geometric.Polygon
 
 gal.Color
 gal.??                # draw on the canvas
+gal.Window            # modify current window settings (zoom, highlight,...)?
 
 ??.Net
 
 plugin.Manager       # register plugins
+plugin.gui.Button
 plugin.gui.Dialog    # create wx dialogs
+plugin.gui.Menu
 
 tool.??     # run tools, register tools?
 
@@ -64,7 +67,7 @@ io.Import
 io.Export
 io.Plot    # merge with export?
 
-erc.??     # create new erc rule, run erc?
+rules.Erc  # create new erc rule, run erc?
 
 utils.??   # helpers for schematic/symbol generation
 ```
@@ -92,7 +95,7 @@ io.Import
 io.Export
 io.Plot    # merge with export?
 
-drc.??     # create new drc rule, run drc?
+rules.Drc  # create new drc rule, run drc?
 
 utils.??   # helpers for footprint/board generation (like in KicadModTree)
 ```
