@@ -9,7 +9,7 @@ kicad          # main package
 |- common.py      # common stuff (geometry, colors, project handling?)
 |- eeschema.py    # schematic and symbols
 |- pcbnew.py      # board and footprints
-|- util.py        # scripting, wizard,... (stuff not directly depending on c++ code?)
+|- util.py        # scripting, wizard,... (merge with common?, only non C++ dependent?)
 ```
 
 ## Common
