@@ -6,8 +6,35 @@ https://github.com/swig/swig/issues/805
 
 ```
 kicad          # main package
-|- common      # common stuff (geometry)
-|- eeschema    # schematic and symbols
-|- pcbnew      # board and footprints
-|- util        # scripting, wizard,... (stuff not directly depending on c++ code?)
+|- common.py      # common stuff (geometry, colors, project handling?)
+|- eeschema.py    # schematic and symbols
+|- pcbnew.py      # board and footprints
+|- util.py        # scripting, wizard,... (stuff not directly depending on c++ code?)
+```
+
+## Common
+
+```
+```
+
+## Eeschema
+
+```
+```
+
+## Pcbnew
+
+```python
+Board
+|- __init__()                # create new board
+|- (static) from_editor()    # get board from editor
+|- (static) from_file(file)  # load board from file
+|- (static) to_file(file)    # store board to file
+
+```
+
+
+## Util
+
+```
 ```
