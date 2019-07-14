@@ -15,7 +15,7 @@ kicad          # main package
 ## Common
 
 ```
-geometric.Point1D?
+geometric.Point1D?   # geometric -> primitives?
 geometric.Point2D
 geometric.Point3D
 geometric.Distance
@@ -25,8 +25,16 @@ geometric.Polygon
 
 gal.??                # draw on the canvas
 
-plugin.Register
-plugin.gui.Dialog
+??.Net
+
+plugin.Manager       # register plugins
+plugin.gui.Dialog    # create wx dialogs
+
+tool.??     # run tools, register tools?
+
+io.Import   # whole projects
+io.Export   # whole projects
+io.Utils    # read/write KiCad config files
 ```
 
 ## Eeschema
@@ -46,6 +54,12 @@ item.Pin
 item.Polygon
 item.Text
 item.Track
+
+??.Layer
+
+io.Import
+io.Export
+io.Plot    # merge with export?
 ```
 
 ## Pcbnew
@@ -66,14 +80,14 @@ item.Via
 item.Zone
 
 ??.Layer
-??.Net     # move to commons
 
 io.Import
 io.Export
-io.Plot
+io.Plot    # merge with export?
 ```
 
 ## Util
 
 ```
+scripting.Argparse  # import data from .yml files, footprint wizard,...
 ```
