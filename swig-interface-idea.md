@@ -47,7 +47,6 @@ Symbol
 item.Arc
 item.Bus
 item.Circle
-
 item.Graphic
 item.Line
 item.Pin
