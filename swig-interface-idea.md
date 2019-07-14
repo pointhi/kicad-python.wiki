@@ -23,6 +23,7 @@ geometric.Rect
 geometric.Line
 geometric.Polygon
 
+gal.Color
 gal.??                # draw on the canvas
 
 ??.Net
