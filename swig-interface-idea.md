@@ -97,6 +97,7 @@ utils.??   # helpers for footprint/board generation (like in KicadModTree)
 
 ```
 scripting.Bom     # create a BOM
+scripting.IO      # create importer and exporter for file formats
 scripting.Wizard  # create footprints/symbols/3d-models
 scripting.Tool    # create Action Plugin (to some extend also scriptable)
 scripting.util.Argparse  # import data from .yml files, footprint wizard,...
