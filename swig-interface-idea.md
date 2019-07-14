@@ -33,6 +33,9 @@ plugin.gui.Dialog    # create wx dialogs
 
 tool.??     # run tools, register tools?
 
+settings.?? # read/write settings, change settings
+??.??       # read/write library table
+
 io.Import   # whole projects
 io.Export   # whole projects
 io.Utils    # read/write KiCad config files
