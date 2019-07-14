@@ -102,4 +102,6 @@ scripting.Wizard  # create footprints/symbols/3d-models
 scripting.Tool    # create Action Plugin (to some extend also scriptable)
 scripting.util.Argparse  # import data from .yml files, footprint wizard,...
 scripting.util.Parameter # defines a specified datavalue (measurement,... imported from file or wizard)
+
+??.??  # create new supplier for library entries (like from a parts database)
 ```
