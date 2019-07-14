@@ -14,7 +14,7 @@ kicad          # main package
 
 ## Common
 
-```python
+```
 geometric.Point1D?
 geometric.Point2D
 geometric.Point3D
@@ -22,11 +22,30 @@ geometric.Distance
 geometric.Rect
 geometric.Line
 geometric.Polygon
+
+gal.??                # draw on the canvas
+
+plugin.Register
+plugin.gui.Dialog
 ```
 
 ## Eeschema
 
 ```
+Schematic
+Sheet
+Symbol
+
+item.Arc
+item.Bus
+item.Circle
+
+item.Graphic
+item.Line
+item.Pin
+item.Polygon
+item.Text
+item.Track
 ```
 
 ## Pcbnew
@@ -47,21 +66,12 @@ item.Via
 item.Zone
 
 ??.Layer
-??.Net
+??.Net     # move to commons
 
 io.Import
 io.Export
 io.Plot
 ```
-
-```
-Board extends BoardItem          # representation of a pcb-board
-|- __init__()                    # create new board
-|- (static) from_editor()        # get board from editor
-|- (static) from_file(file)      # load board from file
-|- (static) to_file(file)        # store board to file
-```
-
 
 ## Util
 
