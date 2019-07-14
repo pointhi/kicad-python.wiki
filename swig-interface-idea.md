@@ -84,10 +84,13 @@ item.Zone
 io.Import
 io.Export
 io.Plot    # merge with export?
+
+utils.??   # helpers for footprint/board generation (like in KicadModTree)
 ```
 
 ## Util
 
 ```
 scripting.Argparse  # import data from .yml files, footprint wizard,...
+scripting.Parameter # defines a specified datavalue (measurement,... imported from file or wizard)
 ```
