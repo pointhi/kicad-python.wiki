@@ -1,10 +1,10 @@
 # Idea
 
-Instead of having a separate repo, it will be included into KiCad upstream. This allows us to directly interface to _pcbnew.so for example. I need to look into the details, but it should be possible to define a class structure in swig which is independent on the C++ class structure (including renaming and properties instead of getter/setter). This causes a lot of work, because we cannot use the include directies of swig, but on the other hand makes us extremly independent on the original code-base regarding interface design. Furthermore, this means we will not expose any features whichw we actually not want to have exposed.
+Instead of having a separate repo, it will be included into KiCad upstream. This allows us to directly interface to _pcbnew.so for example. I need to look into the details, but it should be possible to define a class structure in swig which is independent on the C++ class structure (including renaming and properties instead of getter/setter). This causes a lot of work, because we cannot use the include directive of swig, but on the other hand makes us extremely independent on the original code-base regarding interface design. Furthermore, this means we will not expose any features which we actually not want to have exposed.
 
-I think an important step before getting pcbnew+eeschema working in a nice way would be to unify the coordinate system so we can link both together without symbol duplicates. Furthermore, _pcbnew.so,... should dynamically linked to the kface libraries (probably be renamed to pcbnew.so or so?) To reduce redundant compilation and storage usage.
+I think an important step before getting pcbnew+eeschema working in a nice way would be to unify the coordinate system so we can link both together without symbol duplicates. Furthermore, _pcbnew.so,... should dynamically linked to the kiface libraries (probably be renamed to pcbnew.so or so?) To reduce redundant compilation and storage usage.
 
-# DevelopmentResources
+# Development Resources
 
 https://github.com/swig/swig/issues/805
 
@@ -37,7 +37,7 @@ gal.Window            # modify current window settings (zoom, highlight,...)?
 
 plugin.Manager       # register plugins
 plugin.gui.Button
-plugin.gui.Dialog    # create wx dialogs
+plugin.gui.Dialog    # create wx dialog
 plugin.gui.Menu
 
 tool.??     # run tools, register tools?
@@ -114,7 +114,7 @@ scripting.IO      # create importer and exporter for file formats
 scripting.Wizard  # create footprints/symbols/3d-models
 scripting.Tool    # create Action Plugin (to some extend also scriptable)
 scripting.util.Argparse  # import data from .yml files, footprint wizard,...
-scripting.util.Parameter # defines a specified datavalue (measurement,... imported from file or wizard)
+scripting.util.Parameter # defines a specified data-value (measurement,... imported from file or wizard)
 
 ??.??  # create new supplier for library entries (like from a parts database)
 ```
